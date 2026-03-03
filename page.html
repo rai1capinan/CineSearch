@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>CineSearch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <header>
+    <h1 class="logo">CineSearch</h1>
+ 
+    <form id="searchForm" class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar filmes...">
+ 
+      <select id="typeFilter">
+        <option value="" class="option">Todos</option>
+        <option value="movie">Filmes</option>
+        <option value="series">Séries</option>
+      </select>
+ 
+      <button type="submit">Buscar</button>
+    </form>
+  </header>
+ 
+  <section class="banner">
+    <div class="title1">
+      <h2>Filmes e Séries para você</h2>
+      <br>
+      <p>Descubra agora os melhores filmes e séries</p>
+    </div>
+  </section>
+ 
+  <section>
+    <h3 class="title">Resultados:</h3>
+    <div id="movies" class="movies-row"></div>
+   
+   
+    <div class="buttons">
+        <br>
+    <button id="prevBtn" class="button">Anterior</button>
+    <button id="nextBtn" class="button">Próxima</button>
+    </div>
+  </section>
+<br><br>
+  <section>
+    <h3 class="Historico">Histórico</h3>
+    <br>
+    <ul id="historyList"></ul>
+  </section>
+ 
+ 
+  <div id="modal" class="modal-overlay">
+    <div class="modal-content">
+      <span id="closeModal">X</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+ 
+  <script src="script.js"></script>
+ 
+ 
+</body>
+</html>
